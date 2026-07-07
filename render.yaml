@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: autonomous-earner-api
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python dry_run_bot.py --production --port $PORT
+    plan: free

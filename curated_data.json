@@ -1,0 +1,22 @@
+[
+    {
+        "id": "job-101",
+        "title": "Remote AI Engineer (MLOps)",
+        "source": "AI/ML Remote Jobs Feed",
+        "timestamp": "2026-07-05T10:00:00+00:00",
+        "data_payload": {
+            "description": "Looking for an experienced MLOps engineer to scale our LLM pipelines.",
+            "url": "https://example.com/jobs/1"
+        }
+    },
+    {
+        "id": "job-102",
+        "title": "Machine Learning Researcher (Remote)",
+        "source": "AI/ML Remote Jobs Feed",
+        "timestamp": "2026-07-04T15:30:00+00:00",
+        "data_payload": {
+            "description": "Researching novel transformer architectures for vision models.",
+            "url": "https://example.com/jobs/2"
+        }
+    }
+]
