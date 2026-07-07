@@ -346,7 +346,7 @@ def upsert_records(existing_jobs: list, new_jobs: list) -> list:
 
 # FastAPI Application Definition
 app = FastAPI(title="Autonomous Earner Job Feed Serving API")
-PROXY_SECRET = "super-secret-proxy-key"  # nosec B105
+PROXY_SECRET = "25010470-79f8-11f1-8ffe-ad5bca716198"  # nosec B105
 
 app.add_middleware(
     CORSMiddleware,
